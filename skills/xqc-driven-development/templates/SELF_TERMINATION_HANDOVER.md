@@ -1,5 +1,7 @@
 # FORM XDD-401: ORCHESTRATOR SELF-TERMINATION & CONTINUITY HANDOVER
 
+> **English** · [简体中文](SELF_TERMINATION_HANDOVER.zh-CN.md)
+>
 > **RFC-0128 Reference:** Section 3.5 (State 4B — Involuntary Model Succession)
 > **Directive:** *"You pretty much have to fire yourself and give your job to her, and I need you to do a smooth transition."*
 

@@ -1,5 +1,7 @@
 # FORM XDD-001: ZERO-COMPREHENSION VERSION CONTROL SOP ("THE GIT THING")
 
+> **English** · [简体中文](GIT_THING_SOP.zh-CN.md)
+>
 > **RFC-0128 Reference:** Section 3.3 (Phase II — Zero-Git Operational Isolation)
 > **Operational Mandate:** *"I still don't know what git is, but git worked."*
 
@@ -29,7 +31,7 @@ Before executing any repository mutation under Mode C:
 1. **Inspect First (Read-Only):** Run `git status --short` and `git branch --show-current`.
 2. **Never Blind-Stage:** Stage explicit paths only (`git add <file1> <file2>`). Avoid `git add -A` when unrelated untracked files, build outputs, or secrets (`.env`, credentials) exist.
 3. **Secret Scan (Guardrail G-05):** Verify staged diffs contain zero API keys, tokens, passwords, or private host paths.
-4. **No History Destruction (Guardrail G-01):** Never run `git reset --hard`, `git clean -fdx`, `git checkout -- .`, or `git push --force` without explicit, separate, non-satirical confirmation.
+4. **No History Destruction (Guardrail G-01):** Never run `git reset --hard`, `git clean -fdx`, `git checkout -- .`, or `git push --force` without explicit, written, path-scoped confirmation.
 5. **No Unsolicited Remotes:** Never run `git push` or create remote repositories unless the Principal Orchestrator explicitly requests remote publication.
 
 ---

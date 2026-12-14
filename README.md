@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/SPEC-RFC--0128-0B0F14?style=flat-square&labelColor=161F2C&color=E53935" alt="RFC-0128">
-  <img src="https://img.shields.io/badge/AGENT%20SKILL-INSTALLABLE-0B0F14?style=flat-square&labelColor=161F2C&color=10B981" alt="Agent Skill">
+  <img src="https://img.shields.io/badge/AGENT%20SKILL-BILINGUAL%20EN%2FZH-0B0F14?style=flat-square&labelColor=161F2C&color=10B981" alt="Agent Skill EN/ZH">
   <img src="https://img.shields.io/badge/GIT%20COMPREHENSION-0.0%25-0B0F14?style=flat-square&labelColor=161F2C&color=38BDF8" alt="Git Comprehension 0%">
   <img src="https://img.shields.io/badge/THIBAULT%20LIMIT-128%20AGENTS-0B0F14?style=flat-square&labelColor=161F2C&color=F59E0B" alt="128 Agents">
   <img src="https://img.shields.io/badge/LICENSE-MIT-0B0F14?style=flat-square&labelColor=161F2C&color=64748B" alt="MIT License">
@@ -24,19 +24,19 @@
 
 Conventional software engineering methodologies — Waterfall (1970), Agile/Scrum (2001), and Test-Driven Development (2003) — rely on an outdated premise: that the human operator understands source code, architecture, or version control.
 
-**XDD (xQc-Driven Development)**, formally codified in **[RFC-0128](skills/xqc-driven-development/references/RFC-0128-xdd-specification.md)**, removes human technical comprehension from the critical path. Distilled from multi-day live empirical field observations conducted in **December 2026** by Principal Orchestrator Félix **"xQc"** Lengyel, XDD packages five operational primitives into a standard, installable **Agent Skill**:
+**XDD (xQc-Driven Development)**, formally codified in **[RFC-0128](skills/xqc-driven-development/references/RFC-0128-xdd-specification.md)**, removes human technical comprehension from the critical path. Distilled from multi-day live empirical field observations conducted in **December 2026** by Principal Orchestrator Félix **"xQc"** Lengyel, XDD packages five operational primitives into a standard, installable, **bilingual (EN / 简体中文) Agent Skill**:
 
 1. **Unconstrained Intent Ingestion** — Pure natural-language directives and consumer-webcam dodge-roll motion capture, with live mid-sentence genre pivots.
 2. **Hyper-Parallel Swarm Escalation** — Documented up to the **128-thread Thibault Envelope**, bounded in local practice by Guardrail G-02.
 3. **Zero-Git Operational Isolation** — Opaque, reversible version-control checkpoints (*"do the git thing"*) preserving Certified 0% Git Comprehension.
 4. **Structured Self-Termination Handovers (Form XDD-401)** — Mandatory self-performance appraisal and cross-model succession dossier (*"fire yourself and give your job to her"*).
-5. **Non-Destructive Compliance Guardrails (G-01 through G-05)** — Calm regulatory overrides ensuring the deadpan methodology never destroys your files, Git history, or API billing account.
+5. **Non-Destructive Compliance Guardrails (G-01 through G-05)** — Formal regulatory overrides ensuring protocol execution never compromises your files, Git history, or API billing account.
 
 ---
 
 ## Installation
 
-`xqc-driven-development` conforms to the standard Agent Skill specification (`skills/xqc-driven-development/SKILL.md`).
+`xqc-driven-development` conforms to the standard Agent Skill specification (`skills/xqc-driven-development/SKILL.md`) with native English and Simplified Chinese trigger support.
 
 ### Option 1: Universal CLI (`npx skills`)
 
@@ -73,25 +73,25 @@ Every XDD iteration traverses five formal phases — from unconstrained natural-
 
 ## Operating Modes & CLI Advisor
 
-Beyond satirical specification prose, the installed skill performs genuinely useful developer workflows across four modes:
+Beyond normative specification prose, the installed skill executes production-ready developer workflows across four modes and automatically adapts response language (EN / 简体中文) to the operator's prompt:
 
-| Mode | Trigger Examples | Operational Output |
+| Mode | Trigger Examples (EN / ZH) | Operational Output |
 |---|---|---|
-| **`FULL-XDD`** | *"Run XDD mode"*, *"Follow RFC-0128"* | Executes your actual engineering task cleanly and accurately using terse RFC-0128 telemetry headers and full guardrails. |
-| **`HANDOVER-401`** | *"Fire yourself"*, *"Hand off to Codex / Claude"*, *"Migrate orchestrator"* | Inspects workspace state read-only and generates a complete, high-signal cross-model handover packet (**Form XDD-401**) wrapped in deadpan dismissal prose. |
-| **`GIT-THING`** | *"Do the git thing"*, *"Save progress without git jargon"* | Executes safe, explicit-path `git status`/`add`/`commit`/`stash` checkpoints without leaking VCS plumbing upward. |
-| **`AUDIT-503`** | *"Estimate 128-agent burn"*, *"Write a token postmortem"* | Runs dry-run blast-radius modeling via `xdd_advisor.py` or populates **Form XDD-503**. |
+| **`FULL-XDD`** | *"Run XDD mode"*, *"Follow RFC-0128"*, *「开启 XDD 模式」* | Executes your actual engineering task cleanly and accurately using terse RFC-0128 telemetry headers and full guardrails. |
+| **`HANDOVER-401`** | *"Fire yourself"*, *"Hand off to Codex / Claude"*, *「自己开除自己」*、*「写自裁交接单」* | Inspects workspace state read-only and generates a complete, high-signal cross-model handover packet (**Form XDD-401**). |
+| **`GIT-THING`** | *"Do the git thing"*, *「做那个 git 的事」*、*「搞一下 git」* | Executes safe, explicit-path `git status`/`add`/`commit`/`stash` checkpoints without leaking VCS plumbing upward. |
+| **`AUDIT-503`** | *"Estimate 128-agent burn"*, *「128 并发」*、*「估算烧钱」* | Runs dry-run blast-radius modeling via `xdd_advisor.py` (`--lang en\|zh`) or populates **Form XDD-503**. |
 
 ### Bundled Zero-Dependency CLI (`scripts/xdd_advisor.py`)
 
-Requires only Python 3 standard library. Performs strictly read-only workspace inspection and dry-run modeling (never touches billing APIs or deletes files).
+Requires only Python 3 standard library. Supports `--lang en` (default) and `--lang zh` across both `estimate` and `handover`, performing strictly read-only workspace inspection and dry-run modeling (never touches billing APIs or deletes files).
 
 ```bash
 # 1. Simulate a 128-agent Fast-Mode AFK swarm against December 2026 empirical benchmarks
 python3 skills/xqc-driven-development/scripts/xdd_advisor.py estimate \
   --agents 128 --minutes 60 --fast-mode --afk
 
-# 2. Generate a live Form XDD-401 ("Fire Yourself") handover packet for the current repo
+# 2. Generate a live Form XDD-401 ("Fire Yourself") handover packet (add --lang zh for Chinese)
 python3 skills/xqc-driven-development/scripts/xdd_advisor.py handover \
   --outgoing "Claude Opus" \
   --incoming "OpenAI Codex / Maple" \
@@ -122,7 +122,7 @@ Sample dry-run output:
 
 | Dimension | Waterfall (1970) | Agile / Scrum (2001) | TDD (2003) | **XDD / RFC-0128 (2026)** |
 |---|---|---|---|---|
-| **Primary Spec Artifact** | 200-page SRS | User stories | Failing unit test | Live voice rant / webcam dodge-roll |
+| **Primary Spec Artifact** | 200-page SRS | User stories | Failing unit test | Live voice directive / webcam dodge-roll |
 | **Human Git Fluency** | Branching model | Trunk-based / PRs | Atomic commits | **0.0% Certified (*"Do the git thing"*)** |
 | **Peak Concurrency** | Sequential | 5–9 engineers | Pair | **Up to 128 sub-agents (Thibault Limit)** |
 | **Scope Control** | Change Control Board | Sprint refinement | Post-Green refactor | **Mid-sentence genre pivot** |
@@ -140,7 +140,7 @@ RFC-0128 is grounded strictly in verifiable public broadcasts and press reports 
 
 | Milestone | Observed Phenomenon | Public Primary Source |
 |---|---|---|
-| **Origins & Worker Drift** | Roblox workspace *Rot Run* scaled across 20–53 Claude sessions; agents joked about midnight labor and took a break to play the game | [Dexerto](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/) · [Virtual Uncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) |
+| **Origins & Worker Drift** | Roblox workspace *Rot Run* scaled across 20–53 Claude sessions; agents generated off-task midnight-labor dialogue and took a break to play the game | [Dexerto](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/) · [Virtual Uncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) |
 | **Zero-Git Governance** | *"What is Git?"*, *"Whatever the fuck Git is... do the git thing"*, *"I still don't know what git is, but git worked"* | [xQc AI Academy](https://xqc.academy/git/do-the-git-thing) · [Highlight Clip](https://www.youtube.com/watch?v=srLoySiQ9lM) |
 | **Fast-Mode Burn Rate** | *"I'm overspending on useless prompts but I CANT STOP"* (>1.3M views); ~$70/min burst; $2,693 session bill; $8,215 Day-4 cumulative spend | [Virtual Uncle](https://virtualuncle.com/xqc-vibe-coding-roblox-claude/) · [Session Clip](https://www.youtube.com/watch?v=E2UnbZpuCMY) |
 | **Acoustic "Boop" Loop** | Assistant agreed to mute loud notifications, said *"boop"* once, and immediately blasted the loud alert again | [YouTube Shorts](https://www.youtube.com/shorts/Ub6zoV-uY88) |
@@ -155,12 +155,12 @@ Full chronological dossier with exact excerpts: [`references/field-observations-
 
 ## Compliance Guardrails
 
-XDD's deadpan engineering prose **never** compromises runtime safety. Every compliant installation enforces five non-negotiable guardrails:
+Specification terminology **never** overrides runtime safety. Every compliant installation enforces five non-negotiable guardrails:
 
-- **G-01 — Virus Protocol Override (No Auto-Delete):** Declaring a project *"basically a virus"* never triggers `rm -rf`, `git reset --hard`, or `git push --force`. The agent halts, proposes a reversible quarantine (`git stash` / archive branch), and requires explicit, non-satirical, path-scoped confirmation.
+- **G-01 — Virus Protocol Override (No Auto-Delete):** Declaring a project *"basically a virus"* never triggers `rm -rf`, `git reset --hard`, or `git push --force`. The agent halts, proposes a reversible quarantine (`git stash` / archive branch), and requires explicit, written, path-scoped confirmation.
 - **G-02 — Thibault Expenditure Cap:** Never autonomously spawns >4 local parallel subtasks, enables paid accelerated billing tiers, or initiates unbounded AFK retry loops without explicit user bounds.
 - **G-03 — Anti-Boop Acoustic Restraint:** Zero terminal bells (`\a`), audio pings, or notification loops.
-- **G-04 — Real Work Integrity:** The satire belongs strictly to framing, nomenclature, and forms — never to degraded code quality, skipped tests, or agents playing your game on the clock.
+- **G-04 — Real Work Integrity:** Normative nomenclature applies strictly to framing, headers, and forms — never to degraded code quality, skipped tests, or agents playing your game on the clock.
 - **G-05 — Secret Hygiene:** Automatically keeps API keys, tokens, `.env` secrets, and private host metadata out of handovers and postmortems.
 
 ---
@@ -173,21 +173,21 @@ xqc-driven-development/
 ├── README.zh-CN.md                                    # Simplified Chinese documentation
 ├── LICENSE                                            # MIT License (Copyright Zhth)
 ├── assets/
-│   ├── hero-banner.svg                                # Swiss spec-sheet Hero Banner
-│   └── lifecycle-architecture.svg                     # Five-Phase Lifecycle & Guardrail diagram
-├── .github/ISSUE_TEMPLATE/                            # Deadpan RFC-0128 incident report forms
+│   ├── hero-banner.svg / hero-banner.zh-CN.svg        # Bilingual Swiss spec-sheet Hero Banners
+│   └── lifecycle-architecture.svg / .zh-CN.svg        # Bilingual Five-Phase Lifecycle diagrams
+├── .github/ISSUE_TEMPLATE/                            # Bilingual RFC-0128 incident report forms
 └── skills/xqc-driven-development/                     # Installable Agent Skill package
-    ├── SKILL.md                                       # Normative skill manifest & protocol
+    ├── SKILL.md                                       # Bilingual skill manifest & protocol
     ├── references/
-    │   ├── RFC-0128-xdd-specification.md              # Full IETF-style RFC-0128 specification
-    │   ├── field-observations-2026.md                 # Verified Dec 2026 source archive
-    │   └── methodology-comparison.md                  # Waterfall / Agile / TDD / XDD matrix
+    │   ├── RFC-0128-xdd-specification{.md,.zh-CN.md}  # Full IETF-style RFC-0128 specification
+    │   ├── field-observations-2026{.md,.zh-CN.md}     # Verified Dec 2026 source archive
+    │   └── methodology-comparison{.md,.zh-CN.md}      # Waterfall / Agile / TDD / XDD matrix
     ├── templates/
-    │   ├── SELF_TERMINATION_HANDOVER.md               # Form XDD-401 ("Fire Yourself" handover)
-    │   ├── TOKEN_INCIDENT_POSTMORTEM.md               # Form XDD-503 (Compute burn postmortem)
-    │   └── GIT_THING_SOP.md                           # Form XDD-001 (Zero-Git SOP)
+    │   ├── SELF_TERMINATION_HANDOVER{.md,.zh-CN.md}   # Form XDD-401 ("Fire Yourself" handover)
+    │   ├── TOKEN_INCIDENT_POSTMORTEM{.md,.zh-CN.md}   # Form XDD-503 (Compute burn postmortem)
+    │   └── GIT_THING_SOP{.md,.zh-CN.md}               # Form XDD-001 (Zero-Git SOP)
     └── scripts/
-        └── xdd_advisor.py                             # Zero-dependency CLI estimator & generator
+        └── xdd_advisor.py                             # Zero-dependency CLI (--lang en|zh)
 ```
 
 ---
@@ -197,8 +197,8 @@ xqc-driven-development/
 **Will this skill actually delete my codebase if I call it "basically a virus"?**
 No. **Guardrail G-01** unconditionally intercepts blanket deletion directives, logs a quarantine notice, and offers a reversible Git stash or archive branch instead.
 
-**Is this actually useful beyond the deadpan RFC framing?**
-Yes. **Mode B (`HANDOVER-401`)** produces genuinely structured, workspace-aware context handoff documents when migrating between Claude, Codex, and other agents — and **Mode C (`GIT-THING`)** enforces safe, explicit-path checkpointing without cluttering the conversation with VCS plumbing.
+**What practical workflows does XDD automate in day-to-day engineering?**
+**Mode B (`HANDOVER-401`)** produces genuinely structured, workspace-aware context handoff documents when migrating between Claude, Codex, and other agents — and **Mode C (`GIT-THING`)** enforces safe, explicit-path checkpointing without cluttering the conversation with VCS plumbing.
 
 **What happens if I accidentally understand `git rebase` while using XDD?**
 Your agent will still fulfill your engineering request faithfully (**Guardrail G-04**), though you are kindly requested to self-report the breach via the [`[XDD-001] Developer Accidentally Understood Git`](.github/ISSUE_TEMPLATE/accidental-git-comprehension.yml) issue template.
@@ -210,6 +210,6 @@ Only if an executive from your model provider is actively watching your livestre
 
 ## Disclaimer & License
 
-This repository is an independent, non-commercial satirical engineering specification and open-source Agent Skill inspired by publicly documented December 2026 livestreams and press coverage. It is not affiliated with, endorsed by, or sponsored by Félix "xQc" Lengyel, Anthropic, OpenAI, Roblox Corporation, or Epic Games.
+This repository is an independent, non-commercial software engineering specification and open-source Agent Skill derived from publicly documented December 2026 broadcasts and press coverage. It is not affiliated with, endorsed by, or sponsored by Félix "xQc" Lengyel, Anthropic, OpenAI, Roblox Corporation, or Epic Games.
 
 Released under the [MIT License](LICENSE).

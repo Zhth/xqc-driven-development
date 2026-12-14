@@ -1,34 +1,36 @@
-name: "[XDD-503] Insufficient Token Burn / Concurrency Regression"
-description: Report a calibration defect in xdd_advisor.py or abnormally frugal token consumption.
+name: "[XDD-503] Insufficient Token Burn / Concurrency Regression / Token 燃烧不足或并发回归"
+description: Report a calibration defect in xdd_advisor.py or Guardrail G-02 throttling anomaly. / 上报 xdd_advisor.py 估算偏差、消费速率偏低或护栏 G-02 限流异常。
 title: "[XDD-503] Expenditure / swarm anomaly: "
 labels: ["telemetry", "form-xdd-503"]
 body:
   - type: markdown
     attributes:
       value: |
-        Report calibration discrepancies in `scripts/xdd_advisor.py` or unexpected Guardrail G-02 throttling behavior. Note: Guardrail G-02 intentionally caps unapproved local concurrency at `<= 4` to protect your credit card.
+        Report calibration discrepancies in `scripts/xdd_advisor.py` (`--lang en|zh`) or unexpected Guardrail G-02 throttling behavior. Note: Guardrail G-02 intentionally caps unapproved local concurrency at `<= 4`.
+
+        用于上报 `scripts/xdd_advisor.py`（中英文输出）的经验校准偏差或护栏 G-02 限流异常。注：未显式授权时，护栏 G-02 默认将本地并发限制在 `<= 4`。
   - type: input
     id: command_run
     attributes:
-      label: Command / Configuration Invoked
-      placeholder: "python3 scripts/xdd_advisor.py estimate --agents 128 --minutes 60 --fast-mode"
+      label: Command / Configuration Invoked / 执行的命令或配置
+      placeholder: "python3 scripts/xdd_advisor.py estimate --lang zh --agents 128 --minutes 60 --fast-mode"
     validations:
       required: true
   - type: dropdown
     id: tier
     attributes:
-      label: Target Concurrency Tier
+      label: Target Concurrency Tier / 目标并发层级
       options:
-        - "Tier 0: Single-Window Baseline (1 agent)"
-        - "Tier 1: Guardrail G-02 Default Squad (2–4 agents)"
-        - "Tier 2: Live-Broadcast Swarm (20–53 agents)"
-        - "Tier 3: Thibault Envelope (128 sub-agents)"
+        - "Tier 0: Single-Window Baseline (1 agent) / 单窗口基线（1 代理）"
+        - "Tier 1: Guardrail G-02 Default Squad (2–4 agents) / 护栏默认小队（2–4 代理）"
+        - "Tier 2: Live-Broadcast Swarm (20–53 agents) / 直播级蜂群（20–53 代理）"
+        - "Tier 3: Thibault Envelope (128 sub-agents) / Thibault 极限包络（128 子代理）"
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Observed vs. Expected Behavior
-      description: Describe the discrepancy in risk classification, output formatting, or advisory triggers.
+      label: Observed vs. Expected Behavior / 实际表现与预期差异
+      description: Describe the discrepancy in risk classification, output formatting, or advisory triggers. / 说明风险定级、双语格式或护栏建议中的具体偏差。
     validations:
       required: true

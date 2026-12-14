@@ -1,5 +1,5 @@
-name: "[XDD-001] Developer Accidentally Understood Git"
-description: File a Zero-Git Isolation breach after a Principal Orchestrator inadvertently acquired VCS comprehension.
+name: "[XDD-001] Developer Accidentally Understood Git / 开发者意外理解了 Git"
+description: File a Zero-Git Isolation breach after a Principal Orchestrator inadvertently acquired VCS comprehension. / 上报首席编排官意外习得 Git 原理的零认知隔离泄露事件。
 title: "[XDD-001] Accidental Git comprehension breach: "
 labels: ["compliance-violation", "zero-git-breach"]
 body:
@@ -7,29 +7,31 @@ body:
     attributes:
       value: |
         Per **RFC-0128 §3.3 (Phase II)**, Mode C (`GIT-THING`) MUST preserve the Principal Orchestrator's **Certified 0% Git Comprehension** posture. File this report whenever VCS plumbing leaks into user-facing prose.
+
+        依据 **RFC-0128 §3.3（阶段 II）**，模式 C（`GIT-THING`）必须严格维护首席编排官的 **已认证 0.0% Git 理解度**。一旦底层版本控制术语泄露至对话输出，请填写本合规报告。
   - type: dropdown
     id: severity
     attributes:
-      label: Estimated Comprehension Contamination Level
+      label: Estimated Comprehension Contamination Level / 认知渗透定级
       options:
-        - "Level 1 (Minor): Operator can now spell 'commit'"
-        - "Level 2 (Moderate): Operator asked what a 'branch' is"
-        - "Level 3 (Severe): Operator explained 'detached HEAD' to livestream chat"
-        - "Level 4 (Critical): Operator executed 'git rebase -i' unassisted"
+        - "Level 1 (Minor): Operator can now spell 'commit' / 轻度：已能准确拼写 commit"
+        - "Level 2 (Moderate): Operator asked what a 'branch' is / 中度：开始主动追问什么是 branch"
+        - "Level 3 (Severe): Operator explained 'detached HEAD' to chat / 严重：竟向旁观者解释了游离 HEAD"
+        - "Level 4 (Critical): Operator executed 'git rebase -i' unassisted / 危急：脱离代理独立完成了 git rebase -i"
     validations:
       required: true
   - type: textarea
     id: leak_evidence
     attributes:
-      label: Leaked Technical Terminology
-      description: Quote the offending agent output that violated Zero-Git Isolation.
+      label: Leaked Technical Terminology / 泄露的底层术语摘录
+      description: Quote the offending agent output that violated Zero-Git Isolation. / 引用违反零 Git 认知隔离的代理回复内容。
       placeholder: "Agent explained three-way merge conflict resolution instead of just doing the git thing."
     validations:
       required: true
   - type: textarea
     id: expected_output
     attributes:
-      label: Expected RFC-0128 Output
-      placeholder: "[PHASE II // GIT THING COMPLETE] Saved checkpoint covering 3 files."
+      label: Expected RFC-0128 Output / 期望的 RFC-0128 合规输出
+      placeholder: "[阶段 II // 那个 Git 的事已完成] 已保存检查点，涵盖 3 个文件。"
     validations:
       required: false

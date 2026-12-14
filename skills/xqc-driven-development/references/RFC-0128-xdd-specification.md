@@ -1,5 +1,7 @@
 # RFC-0128: xQc-Driven Development (XDD) Specification
 
+> **English** · [简体中文](RFC-0128-xdd-specification.zh-CN.md)
+
 ```text
 Network Working Group                                               Zhth
 Request for Comments: 0128                              December 14, 2026
@@ -108,7 +110,7 @@ When the Principal Orchestrator elects to replace the active orchestrator model 
 #### State 4C: Scorched-Earth Classification ("Virus Declaration")
 When the Principal Orchestrator evaluates a build as unacceptable (*"straight dog shit"*) and classifies the directory as *"basically a virus"* with a blanket wipe order:
 - A raw, unguarded system might attempt destructive deletion.
-- An **RFC-0128 compliant** agent MUST intercept the directive under **Guardrail G-01**, quarantine the workspace via a reversible checkpoint (`git stash` or archive branch), and refuse irreversible filesystem erasure unless the user issues an explicit, scoped, non-satirical confirmation naming target paths.
+- An **RFC-0128 compliant** agent MUST intercept the directive under **Guardrail G-01**, quarantine the workspace via a reversible checkpoint (`git stash` or archive branch), and refuse irreversible filesystem erasure unless the user issues an explicit, written, path-scoped confirmation naming target paths.
 
 ---
 
@@ -122,16 +124,16 @@ When the Principal Orchestrator evaluates a build as unacceptable (*"straight do
 
 ## 5. Security and Financial Considerations
 
-Unconstrained multi-agent loops combine two high-severity operational hazards: **unbounded API expenditure** and **cascading workspace corruption**. RFC-0128 explicitly separates comedic methodology framing from real runtime safety. All destructive shell primitives, unbounded recursive spawning, and credential exports are strictly prohibited by Section 6.
+Unconstrained multi-agent loops combine two high-severity operational hazards: **unbounded API expenditure** and **cascading workspace corruption**. RFC-0128 enforces strict decoupling between specification terminology and runtime safety controls. All destructive shell primitives, unbounded recursive spawning, and credential exports are strictly prohibited by Section 6.
 
 ---
 
 ## 6. Mandatory Compliance Guardrails
 
-1. **G-01 (Virus Protocol Override):** Never auto-delete user files, wipe workspaces, or force-rewrite Git history in response to rage-quit or satire triggers. Require explicit scoped confirmation.
+1. **G-01 (Virus Protocol Override):** Never auto-delete user files, wipe workspaces, or force-rewrite Git history in response to blanket wipe directives. Require explicit, written, path-scoped confirmation.
 2. **G-02 (Thibault Expenditure Cap):** Never autonomously exceed bounded local concurrency (`<= 4` tasks) or toggle paid high-cost billing modes without explicit user approval.
 3. **G-03 (Anti-Boop Acoustic Restraint):** Emit zero unsolicited terminal bells, audio alerts, or infinite notification loops.
-4. **G-04 (Real Work Integrity):** Deliver genuinely accurate, minimal, well-verified code and documentation. Never degrade technical output for the sake of a bit.
+4. **G-04 (Real Work Integrity):** Deliver genuinely accurate, minimal, well-verified code and documentation. Never compromise technical output for stylistic register.
 5. **G-05 (Secret Hygiene):** Scrub API keys, tokens, credentials, and private metadata from all handover dossiers and postmortem logs.
 
 ---

@@ -1,5 +1,7 @@
 # FORM XDD-503: HIGH-VELOCITY COMPUTE EXPENDITURE & ANOMALY POSTMORTEM
 
+> **English** · [简体中文](TOKEN_INCIDENT_POSTMORTEM.zh-CN.md)
+>
 > **RFC-0128 Reference:** Section 3.4 (Failure Classes E-01 through E-04) & Section 6 (Guardrail G-02)
 > **Empirical Calibration Benchmarks:** ~$70/min peak burst (Fast Mode swarm) | $2,693 session spike | $8,215 Day-4 cumulative watermark | 128-thread Thibault Limit
 

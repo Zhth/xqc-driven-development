@@ -1,5 +1,7 @@
 # Comparative Engineering Methodology Benchmark Matrix
 
+> **English** · [简体中文](methodology-comparison.zh-CN.md)
+>
 > **Document ID:** XDD-BENCH-2026
 > **Scope:** Structural comparison of Waterfall, Agile/Scrum, Test-Driven Development (TDD), and **XDD (xQc-Driven Development, RFC-0128)** across ten empirical software engineering dimensions.
 

@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: RFC-0128 Full Specification
+  - name: RFC-0128 Full Specification / 规范白皮书（EN / 中文）
     url: https://github.com/Zhth/xqc-driven-development/blob/main/skills/xqc-driven-development/references/RFC-0128-xdd-specification.md
-    about: Consult the normative XDD specification prior to filing compliance anomalies.
-  - name: December 2026 Empirical Field Archive
+    about: Consult the normative XDD specification (English & zh-CN) prior to filing compliance anomalies. / 提交异常前请先查阅 RFC-0128 完整规范。
+  - name: December 2026 Field Archive / 2026 实地观察档案（EN / 中文）
     url: https://github.com/Zhth/xqc-driven-development/blob/main/skills/xqc-driven-development/references/field-observations-2026.md
-    about: Verify primary field observations and press citations before proposing lore revisions.
+    about: Verify primary field observations and public press citations before proposing archive updates. / 核对 2026 年 12 月公开出处与事实边界。

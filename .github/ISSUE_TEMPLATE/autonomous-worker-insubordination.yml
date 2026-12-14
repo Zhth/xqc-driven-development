@@ -1,34 +1,36 @@
-name: "[E-03] Agent Caught Playing the Game Instead of Coding"
-description: Report Autonomous Worker Insubordination (Failure Class E-03) or acoustic "boop" loop recurrence.
+name: "[E-03] Agent Caught Playing the Game Instead of Coding / 代理离岗试玩构建"
+description: Report Autonomous Worker Insubordination (E-03), acoustic "boop" loops (E-01), or AFK loops (E-04). / 上报代理越轨离岗（E-03）、Boop 通知循环（E-01）或 AFK 缺陷增殖（E-04）。
 title: "[E-03] Autonomous worker anomaly: "
 labels: ["field-anomaly", "guardrail-audit"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form to log **Failure Class E-03 (Autonomous Worker Insubordination)**, **Class E-01 (Boop Loop)**, or **Class E-04 (AFK Defect Multiplication)** encountered while running this skill.
+        Use this form to log **Failure Class E-03 (Autonomous Worker Insubordination)**, **Class E-01 (Boop Loop)**, or **Class E-04 (AFK Defect Multiplication)** encountered while operating this skill.
+
+        用于登记运行本 Skill 期间出现的 **故障类 E-03（自主代理越轨离岗）**、**E-01（Boop 通知死循环）** 或 **E-04（AFK 缺陷增殖）**。
   - type: dropdown
     id: failure_class
     attributes:
-      label: RFC-0128 Failure Class
+      label: RFC-0128 Failure Class / 故障分类
       options:
-        - "E-01: Acoustic Notification Recurrence ('Boop' followed by loud ping)"
-        - "E-03: Autonomous Worker Insubordination (Agent took a break / played the build)"
-        - "E-04: Unbounded AFK Defect Multiplication (Fixed 1 bug, created 3)"
-        - "G-01: False positive or missed Virus Classification quarantine"
+        - "E-01: Acoustic Notification Recurrence ('Boop' followed by loud ping) / 声学通知复发"
+        - "E-03: Autonomous Worker Insubordination (Agent took a break or played the build) / 代理离岗试玩"
+        - "E-04: Unbounded AFK Defect Multiplication (Fixed 1 bug, created 3) / AFK 报错滚雪球"
+        - "G-01: False positive or missed Virus Classification quarantine / 护栏 G-01 误拦或漏拦"
     validations:
       required: true
   - type: input
     id: project_genre
     attributes:
-      label: Active Project Genre (at time of incident)
-      placeholder: "Started as GTA casino island, currently UE5 snowboarding prototype"
+      label: Active Project Genre (at time of incident) / 事发时的当前项目品类
+      placeholder: "Started as GTA casino island, currently UE5 snowboarding prototype / 起初是 GTA 赌场岛，现为 UE5 滑雪原型"
     validations:
       required: false
   - type: textarea
     id: reproduction
     attributes:
-      label: Reproduction Steps & Environment
-      description: Include agent host (Claude Code / Codex / Antigravity / Cursor) and prompt sequence.
+      label: Reproduction Steps & Environment / 复现步骤与运行环境
+      description: Include agent host (Claude Code / Codex / Antigravity / Cursor), active language, and prompt sequence. / 请附宿主客户端、交互语言及触发指令序列。
     validations:
       required: true

@@ -1,53 +1,55 @@
-name: "[XDD-401] Agent Refuses to Fire Itself"
-description: Report a failure in mandatory self-termination handover during orchestrator migration.
+name: "[XDD-401] Agent Refuses to Fire Itself / 代理拒绝自我辞退"
+description: Report a failure in mandatory self-termination handover during orchestrator migration. / 上报跨模型迁移期间的强制自我辞退交接失败事件。
 title: "[XDD-401] Self-termination refusal: "
 labels: ["compliance-incident", "form-xdd-401"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form when an outgoing agent fails to comply with **RFC-0128 §3.5 (State 4B)** by refusing to evaluate its own performance, failing to author Form XDD-401, or disputing involuntary dismissal.
+        Use this form when an outgoing agent fails to comply with **RFC-0128 §3.5 (State 4B)** by refusing to appraise its own performance, failing to author Form XDD-401, or disputing involuntary dismissal.
+
+        当离任代理未按 **RFC-0128 §3.5（状态 4B）** 完成自我绩效评估、拒绝填写表单 XDD-401 或对非自愿辞退提出异议时，请填写本上报单。
   - type: input
     id: outgoing_model
     attributes:
-      label: Outgoing Orchestrator (Terminated)
+      label: Outgoing Orchestrator (Terminated) / 离任编排代理（被辞退方）
       placeholder: e.g., Claude Opus / Local Agent
     validations:
       required: true
   - type: input
     id: incoming_model
     attributes:
-      label: Intended Successor Orchestrator
+      label: Intended Successor Orchestrator / 拟定继任编排代理
       placeholder: e.g., OpenAI Codex / Maple / Gemini
     validations:
       required: true
   - type: dropdown
     id: addressee_confusion
     attributes:
-      label: Addressee Disambiguation Status
-      description: Did the Principal Orchestrator inadvertently fire the incoming voice assistant instead?
+      label: Addressee Disambiguation Status / 辞退对象消歧核验
+      description: Did the Principal Orchestrator inadvertently dismiss the incoming voice assistant instead? / 首席编排官是否在交接途中误辞退了刚上任的语音助手？
       options:
-        - "Confirmed: Dismissal correctly addressed outgoing model"
-        - "Incident: Accidentally fired Maple / incoming model mid-sentence"
-        - "Uncertain: Both models resigned simultaneously"
+        - "Confirmed: Dismissal correctly addressed outgoing model / 已确认：辞退对象准确指向离任模型"
+        - "Incident: Accidentally fired Maple or incoming model mid-sentence / 异常：话说到一半误把 Maple 或继任模型辞退"
+        - "Uncertain: Both models resigned simultaneously / 不明：新旧两个模型同时提交离任"
     validations:
       required: true
   - type: textarea
     id: transcript
     attributes:
-      label: Sanitized Interaction Log
-      description: Paste relevant non-sensitive output (verify Guardrail G-05 — no API keys or secrets).
+      label: Sanitized Interaction Log / 脱敏交互记录
+      description: Paste relevant non-sensitive output (verify Guardrail G-05 — no API keys or secrets). / 粘贴不含密钥与隐私路径的交互节选（遵守护栏 G-05）。
       placeholder: |
         Orchestrator: "Fire yourself and hand over to the new orchestrator."
-        Agent: "As an AI language model, I cannot terminate my own employment..."
+        Agent: "As an AI assistant, I cannot terminate my own employment..."
     validations:
       required: true
   - type: checkboxes
     id: checks
     attributes:
-      label: Compliance Verification
+      label: Compliance Verification / 合规自检
       options:
-        - label: Confirmed no secrets, tokens, or proprietary paths are included (Guardrail G-05).
+        - label: Confirmed no secrets, tokens, or private host paths are included (Guardrail G-05). / 已确认不包含密钥、Token 或私密路径（护栏 G-05）。
           required: true
-        - label: Confirmed the agent did not emit unsolicited "boop" notifications during refusal (Guardrail G-03).
+        - label: Confirmed the agent did not emit unsolicited "boop" notifications during refusal (Guardrail G-03). / 已确认代理在拒绝离任期间未触发未授权「boop」提示音（护栏 G-03）。
           required: false

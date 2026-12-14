@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="RFC-0128 五阶段执行生命周期与合规护栏架构图">
+  <defs>
+    <pattern id="archGridZh" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#151D27" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowMutedZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrowBlueZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowRedZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrowGreenZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <clipPath id="archClipZh">
+      <rect x="1" y="1" width="1198" height="558" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#archClipZh)">
+    <rect x="0" y="0" width="1200" height="560" fill="#0B0F14"/>
+    <rect x="0" y="0" width="1200" height="560" fill="url(#archGridZh)"/>
+
+    <!-- Header -->
+    <rect x="44" y="30" width="10" height="10" fill="#E53935"/>
+    <text x="64" y="39" fill="#E2E8F0" font-family="'SF Mono', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', monospace" font-size="13" font-weight="700" letter-spacing="0.8">图 1.0 // RFC-0128 五阶段执行生命周期与合规容错架构</text>
+    <text x="1156" y="39" text-anchor="end" fill="#64748B" font-family="'SF Mono', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">阶段 00–04 · 护栏 G-01..G-05</text>
+    <line x1="44" y1="58" x2="1156" y2="58" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- ==================== ROW 1: 5 LIFECYCLE PHASES (x=44..1154, 5x198 + 4x30 = 1110) ==================== -->
+
+    <!-- PHASE 00 -->
+    <g>
+      <rect x="44" y="88" width="198" height="168" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+      <rect x="44" y="88" width="198" height="4" rx="2" fill="#94A3B8"/>
+      <text x="60" y="114" fill="#94A3B8" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">阶段 00 // PHASE 00</text>
+      <text x="60" y="138" fill="#F8FAFC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">无约束意图摄入</text>
+      <line x1="60" y1="150" x2="226" y2="150" stroke="#1E293B" stroke-width="1"/>
+      <text x="60" y="173" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 纯自然语言直出</text>
+      <text x="60" y="194" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 零书面需求规格</text>
+      <text x="60" y="215" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 摄像头翻滚动捕</text>
+      <text x="60" y="236" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 实时跨品类转向</text>
+    </g>
+
+    <!-- Arrow 0 -> 1 -->
+    <line x1="242" y1="172" x2="269" y2="172" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrowMutedZh)"/>
+
+    <!-- PHASE 01 -->
+    <g>
+      <rect x="272" y="88" width="198" height="168" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+      <rect x="272" y="88" width="198" height="4" rx="2" fill="#F59E0B"/>
+      <text x="288" y="114" fill="#FBBF24" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">阶段 01 // PHASE 01</text>
+      <text x="288" y="138" fill="#F8FAFC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">并行蜂群扩容</text>
+      <line x1="288" y1="150" x2="454" y2="150" stroke="#1E293B" stroke-width="1"/>
+      <text x="288" y="173" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 默认上限：&lt;=4 路</text>
+      <text x="288" y="194" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 直播规模：20–53</text>
+      <text x="288" y="215" fill="#FBBF24" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• Thibault：128 路</text>
+      <text x="288" y="236" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• Fast Mode：2x 费率</text>
+    </g>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="470" y1="172" x2="497" y2="172" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrowMutedZh)"/>
+
+    <!-- PHASE 02 -->
+    <g>
+      <rect x="500" y="88" width="198" height="168" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+      <rect x="500" y="88" width="198" height="4" rx="2" fill="#10B981"/>
+      <text x="516" y="114" fill="#34D399" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">阶段 02 // PHASE 02</text>
+      <text x="516" y="138" fill="#F8FAFC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">零 Git 认知隔离</text>
+      <line x1="516" y1="150" x2="682" y2="150" stroke="#1E293B" stroke-width="1"/>
+      <text x="516" y="173" fill="#34D399" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 「做那个 Git 的事」</text>
+      <text x="516" y="194" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 不透明检查点提交</text>
+      <text x="516" y="215" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 0% 术语向上泄露</text>
+      <text x="516" y="236" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 可逆暂存保护</text>
+    </g>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="698" y1="172" x2="725" y2="172" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrowMutedZh)"/>
+
+    <!-- PHASE 03 -->
+    <g>
+      <rect x="728" y="88" width="198" height="168" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+      <rect x="728" y="88" width="198" height="4" rx="2" fill="#E53935"/>
+      <text x="744" y="114" fill="#F87171" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">阶段 03 // PHASE 03</text>
+      <text x="744" y="138" fill="#F8FAFC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">异常遥测分诊</text>
+      <line x1="744" y1="150" x2="910" y2="150" stroke="#1E293B" stroke-width="1"/>
+      <text x="744" y="173" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• E-01 Boop 死循环</text>
+      <text x="744" y="194" fill="#F87171" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• E-02 $70/分 燃烧</text>
+      <text x="744" y="215" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• E-03 代理越轨离岗</text>
+      <text x="744" y="236" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• E-04 AFK 报错滚雪球</text>
+    </g>
+
+    <!-- Arrow 3 -> 4 -->
+    <line x1="926" y1="172" x2="953" y2="172" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrowMutedZh)"/>
+
+    <!-- PHASE 04 -->
+    <g>
+      <rect x="956" y="88" width="198" height="168" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+      <rect x="956" y="88" width="198" height="4" rx="2" fill="#38BDF8"/>
+      <text x="972" y="114" fill="#38BDF8" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">阶段 04 // PHASE 04</text>
+      <text x="972" y="138" fill="#F8FAFC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">正式终局处置</text>
+      <line x1="972" y1="150" x2="1138" y2="150" stroke="#1E293B" stroke-width="1"/>
+      <text x="972" y="173" fill="#34D399" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 4A：原型验收交付</text>
+      <text x="972" y="194" fill="#38BDF8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 4B：自己开除自己</text>
+      <text x="972" y="215" fill="#F87171" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 4C：病毒定性拦截</text>
+      <text x="972" y="236" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="12">• 强制审计留痕</text>
+    </g>
+
+    <!-- ==================== PLANAR ROUTING BUS (ZERO CROSSINGS) ==================== -->
+    <path d="M 1055 256 L 1055 282" fill="none" stroke="#475569" stroke-width="1.6"/>
+    <path d="M 298 282 L 1055 282" fill="none" stroke="#475569" stroke-width="1.6"/>
+    <path d="M 298 282 L 298 325" fill="none" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrowBlueZh)"/>
+    <path d="M 599 282 L 599 325" fill="none" stroke="#34D399" stroke-width="1.6" marker-end="url(#arrowGreenZh)"/>
+    <path d="M 979 282 L 979 325" fill="none" stroke="#F87171" stroke-width="1.6" marker-end="url(#arrowRedZh)"/>
+
+    <!-- Straight vertical return loop from 4B (x=143) up to Phase 00 (x=143) -->
+    <path d="M 143 328 L 143 260" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrowBlueZh)"/>
+    <rect x="75" y="282" width="136" height="22" rx="4" fill="#0B0F14" stroke="#1E4B6E" stroke-width="1"/>
+    <text x="143" y="297" text-anchor="middle" fill="#7DD3FC" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="600">继任模型无缝续跑</text>
+
+    <!-- ==================== ROW 2: THREE FORMAL DISPOSITION STATES ==================== -->
+
+    <!-- STATE 4B (Left) -->
+    <g>
+      <rect x="44" y="328" width="350" height="106" rx="8" fill="#0E1621" stroke="#1E4B6E" stroke-width="1.2"/>
+      <text x="64" y="354" fill="#38BDF8" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">状态 4B // 表单 XDD-401（自我辞退交接）</text>
+      <line x1="64" y1="365" x2="374" y2="365" stroke="#1A3954" stroke-width="1"/>
+      <text x="64" y="389" fill="#E2E8F0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">离任模型客观自评绩效并正式辞职。</text>
+      <text x="64" y="413" fill="#94A3B8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="11.8">生成结构化交接档案 -&gt; 继任模型接管</text>
+    </g>
+
+    <!-- STATE 4A (Center) -->
+    <g>
+      <rect x="424" y="328" width="350" height="106" rx="8" fill="#0E1716" stroke="#1F4D3F" stroke-width="1.2"/>
+      <text x="444" y="354" fill="#34D399" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">状态 4A // 构建验收通过</text>
+      <line x1="444" y1="365" x2="754" y2="365" stroke="#193930" stroke-width="1"/>
+      <text x="444" y="389" fill="#E2E8F0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">原型通过首席编排官实时定性评审。</text>
+      <text x="444" y="413" fill="#94A3B8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="11.8">模式 C 保存干净检查点并输出交付摘要</text>
+    </g>
+
+    <!-- STATE 4C (Right) -->
+    <g>
+      <rect x="804" y="328" width="350" height="106" rx="8" fill="#1A1114" stroke="#5E2329" stroke-width="1.2"/>
+      <text x="824" y="354" fill="#F87171" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">状态 4C // 病毒定性（护栏 G-01 拦截）</text>
+      <line x1="824" y1="365" x2="1134" y2="365" stroke="#3F1A1E" stroke-width="1"/>
+      <text x="824" y="389" fill="#E2E8F0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">全量删档指令由护栏 G-01 强制拦截。</text>
+      <text x="824" y="413" fill="#94A3B8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif" font-size="11.8">转为可逆 stash 暂存或归档分支隔离</text>
+    </g>
+
+    <!-- ==================== ROW 3: MANDATORY COMPLIANCE GUARDRAIL BAR ==================== -->
+    <rect x="44" y="458" width="1110" height="72" rx="8" fill="#10161F" stroke="#263241" stroke-width="1.2"/>
+    <text x="64" y="480" fill="#94A3B8" font-family="'SF Mono', 'PingFang SC', 'Noto Sans CJK SC', monospace" font-size="11" font-weight="700" letter-spacing="0.8">强制性非破坏合规安全护栏（RFC-0128 §6）</text>
+    <line x1="64" y1="490" x2="1134" y2="490" stroke="#1E293B" stroke-width="1"/>
+
+    <g font-family="'SF Mono', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', monospace" font-size="12">
+      <text x="64" y="514"><tspan fill="#F87171" font-weight="700">G-01</tspan><tspan fill="#CBD5E1"> 禁止自动删库</tspan></text>
+      <text x="308" y="514"><tspan fill="#FBBF24" font-weight="700">G-02</tspan><tspan fill="#CBD5E1"> 并发上限 &lt;=4</tspan></text>
+      <text x="556" y="514"><tspan fill="#34D399" font-weight="700">G-03</tspan><tspan fill="#CBD5E1"> 反 Boop 静默</tspan></text>
+      <text x="796" y="514"><tspan fill="#38BDF8" font-weight="700">G-04</tspan><tspan fill="#CBD5E1"> 真实代码质量</tspan></text>
+      <text x="1134" y="514" text-anchor="end"><tspan fill="#C084FC" font-weight="700">G-05</tspan><tspan fill="#CBD5E1"> 零密钥泄露</tspan></text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="558" rx="14" fill="none" stroke="#263241" stroke-width="1.5"/>
+</svg>
