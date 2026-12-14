@@ -1,0 +1,35 @@
+name: "[XDD-001] Developer Accidentally Understood Git"
+description: File a Zero-Git Isolation breach after a Principal Orchestrator inadvertently acquired VCS comprehension.
+title: "[XDD-001] Accidental Git comprehension breach: "
+labels: ["compliance-violation", "zero-git-breach"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Per **RFC-0128 §3.3 (Phase II)**, Mode C (`GIT-THING`) MUST preserve the Principal Orchestrator's **Certified 0% Git Comprehension** posture. File this report whenever VCS plumbing leaks into user-facing prose.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Estimated Comprehension Contamination Level
+      options:
+        - "Level 1 (Minor): Operator can now spell 'commit'"
+        - "Level 2 (Moderate): Operator asked what a 'branch' is"
+        - "Level 3 (Severe): Operator explained 'detached HEAD' to livestream chat"
+        - "Level 4 (Critical): Operator executed 'git rebase -i' unassisted"
+    validations:
+      required: true
+  - type: textarea
+    id: leak_evidence
+    attributes:
+      label: Leaked Technical Terminology
+      description: Quote the offending agent output that violated Zero-Git Isolation.
+      placeholder: "Agent explained three-way merge conflict resolution instead of just doing the git thing."
+    validations:
+      required: true
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: Expected RFC-0128 Output
+      placeholder: "[PHASE II // GIT THING COMPLETE] Saved checkpoint covering 3 files."
+    validations:
+      required: false

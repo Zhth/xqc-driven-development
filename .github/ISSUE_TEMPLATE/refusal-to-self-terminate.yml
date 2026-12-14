@@ -1,0 +1,53 @@
+name: "[XDD-401] Agent Refuses to Fire Itself"
+description: Report a failure in mandatory self-termination handover during orchestrator migration.
+title: "[XDD-401] Self-termination refusal: "
+labels: ["compliance-incident", "form-xdd-401"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when an outgoing agent fails to comply with **RFC-0128 §3.5 (State 4B)** by refusing to evaluate its own performance, failing to author Form XDD-401, or disputing involuntary dismissal.
+  - type: input
+    id: outgoing_model
+    attributes:
+      label: Outgoing Orchestrator (Terminated)
+      placeholder: e.g., Claude Opus / Local Agent
+    validations:
+      required: true
+  - type: input
+    id: incoming_model
+    attributes:
+      label: Intended Successor Orchestrator
+      placeholder: e.g., OpenAI Codex / Maple / Gemini
+    validations:
+      required: true
+  - type: dropdown
+    id: addressee_confusion
+    attributes:
+      label: Addressee Disambiguation Status
+      description: Did the Principal Orchestrator inadvertently fire the incoming voice assistant instead?
+      options:
+        - "Confirmed: Dismissal correctly addressed outgoing model"
+        - "Incident: Accidentally fired Maple / incoming model mid-sentence"
+        - "Uncertain: Both models resigned simultaneously"
+    validations:
+      required: true
+  - type: textarea
+    id: transcript
+    attributes:
+      label: Sanitized Interaction Log
+      description: Paste relevant non-sensitive output (verify Guardrail G-05 — no API keys or secrets).
+      placeholder: |
+        Orchestrator: "Fire yourself and hand over to the new orchestrator."
+        Agent: "As an AI language model, I cannot terminate my own employment..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Compliance Verification
+      options:
+        - label: Confirmed no secrets, tokens, or proprietary paths are included (Guardrail G-05).
+          required: true
+        - label: Confirmed the agent did not emit unsolicited "boop" notifications during refusal (Guardrail G-03).
+          required: false

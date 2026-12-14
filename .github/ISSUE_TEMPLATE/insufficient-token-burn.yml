@@ -1,0 +1,34 @@
+name: "[XDD-503] Insufficient Token Burn / Concurrency Regression"
+description: Report a calibration defect in xdd_advisor.py or abnormally frugal token consumption.
+title: "[XDD-503] Expenditure / swarm anomaly: "
+labels: ["telemetry", "form-xdd-503"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report calibration discrepancies in `scripts/xdd_advisor.py` or unexpected Guardrail G-02 throttling behavior. Note: Guardrail G-02 intentionally caps unapproved local concurrency at `<= 4` to protect your credit card.
+  - type: input
+    id: command_run
+    attributes:
+      label: Command / Configuration Invoked
+      placeholder: "python3 scripts/xdd_advisor.py estimate --agents 128 --minutes 60 --fast-mode"
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Target Concurrency Tier
+      options:
+        - "Tier 0: Single-Window Baseline (1 agent)"
+        - "Tier 1: Guardrail G-02 Default Squad (2–4 agents)"
+        - "Tier 2: Live-Broadcast Swarm (20–53 agents)"
+        - "Tier 3: Thibault Envelope (128 sub-agents)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Observed vs. Expected Behavior
+      description: Describe the discrepancy in risk classification, output formatting, or advisory triggers.
+    validations:
+      required: true

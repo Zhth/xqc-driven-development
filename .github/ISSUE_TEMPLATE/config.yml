@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: RFC-0128 Full Specification
+    url: https://github.com/Zhth/xqc-driven-development/blob/main/skills/xqc-driven-development/references/RFC-0128-xdd-specification.md
+    about: Consult the normative XDD specification prior to filing compliance anomalies.
+  - name: December 2026 Empirical Field Archive
+    url: https://github.com/Zhth/xqc-driven-development/blob/main/skills/xqc-driven-development/references/field-observations-2026.md
+    about: Verify primary field observations and press citations before proposing lore revisions.

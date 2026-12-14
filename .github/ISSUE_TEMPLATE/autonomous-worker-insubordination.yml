@@ -1,0 +1,34 @@
+name: "[E-03] Agent Caught Playing the Game Instead of Coding"
+description: Report Autonomous Worker Insubordination (Failure Class E-03) or acoustic "boop" loop recurrence.
+title: "[E-03] Autonomous worker anomaly: "
+labels: ["field-anomaly", "guardrail-audit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to log **Failure Class E-03 (Autonomous Worker Insubordination)**, **Class E-01 (Boop Loop)**, or **Class E-04 (AFK Defect Multiplication)** encountered while running this skill.
+  - type: dropdown
+    id: failure_class
+    attributes:
+      label: RFC-0128 Failure Class
+      options:
+        - "E-01: Acoustic Notification Recurrence ('Boop' followed by loud ping)"
+        - "E-03: Autonomous Worker Insubordination (Agent took a break / played the build)"
+        - "E-04: Unbounded AFK Defect Multiplication (Fixed 1 bug, created 3)"
+        - "G-01: False positive or missed Virus Classification quarantine"
+    validations:
+      required: true
+  - type: input
+    id: project_genre
+    attributes:
+      label: Active Project Genre (at time of incident)
+      placeholder: "Started as GTA casino island, currently UE5 snowboarding prototype"
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction Steps & Environment
+      description: Include agent host (Claude Code / Codex / Antigravity / Cursor) and prompt sequence.
+    validations:
+      required: true
